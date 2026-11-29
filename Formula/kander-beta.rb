@@ -1,29 +1,29 @@
 class KanderBeta < Formula
   desc "Kanban orchestration for multiple AI agents"
   homepage "https://github.com/dualface/kander"
-  version "2.0.0-beta.6"
+  version "2.0.0-beta.7"
   license "MIT"
   conflicts_with "kander", because: "both install a kander executable"
 
   on_macos do
     on_arm do
-      url "https://github.com/dualface/kander/releases/download/v2.0.0-beta.6/kander-darwin-arm64.tar.gz"
-      sha256 "277ea7425ad89fa5000493a06d2e5c4771ea471f7bcda411761a426fc24875e6"
+      url "https://github.com/dualface/kander/releases/download/v2.0.0-beta.7/kander-darwin-arm64.tar.gz"
+      sha256 "a29968ea2152010e9411318e9f80fcbc886fbf2939e4d2e8dbcbcf06ef8bf66f"
     end
     on_intel do
-      url "https://github.com/dualface/kander/releases/download/v2.0.0-beta.6/kander-darwin-amd64.tar.gz"
-      sha256 "48b29eac46ee2f3c481e6b82784c50da8ed3e879d33a5c131280c51b2cd8ac1c"
+      url "https://github.com/dualface/kander/releases/download/v2.0.0-beta.7/kander-darwin-amd64.tar.gz"
+      sha256 "a3ef633721451c83f0b209639b3d6db3b8e529ba1030f5bcd489a2d22c7a8e34"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/dualface/kander/releases/download/v2.0.0-beta.6/kander-linux-arm64.tar.gz"
-      sha256 "8deaabfdf0b59d307693f94d2d71c794471dbc84e96361c25e2d0abf99f6955f"
+      url "https://github.com/dualface/kander/releases/download/v2.0.0-beta.7/kander-linux-arm64.tar.gz"
+      sha256 "c10b1516ef16761d5bf96d9ecf6da940b372622b2434368697cf1d1780b51a54"
     end
     on_intel do
-      url "https://github.com/dualface/kander/releases/download/v2.0.0-beta.6/kander-linux-amd64.tar.gz"
-      sha256 "d86cb86e254996f59b8fd9ca0ed6881af13d76fa555c0cf68b70d842e7b67e86"
+      url "https://github.com/dualface/kander/releases/download/v2.0.0-beta.7/kander-linux-amd64.tar.gz"
+      sha256 "b7aee13e01b091efb098971ae7a2fb2ae9fff6fd17fa47f464d1dbda55a62f33"
     end
   end
 
@@ -32,6 +32,6 @@ class KanderBeta < Formula
   end
 
   test do
-    assert_equal "kander 2.0.0-beta.6", shell_output("#{bin}/kander version").strip
+    assert_equal "kander 2.0.0-beta.7", shell_output("#{bin}/kander version").strip
   end
 end

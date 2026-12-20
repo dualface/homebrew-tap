@@ -1,28 +1,28 @@
 class AgyAccounts < Formula
   desc "Run Antigravity CLI (agy) under several accounts at once"
   homepage "https://github.com/dualface/agy-accounts"
-  version "0.3.0"
+  version "0.3.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/dualface/agy-accounts/releases/download/v0.3.0/agy-accounts-aarch64-apple-darwin.tar.gz"
-      sha256 "c48ed4a3092da134203a0b45c24b5130e3a5a9332627d26e19b7e5106310dadb"
+      url "https://github.com/dualface/agy-accounts/releases/download/v0.3.1/agy-accounts-aarch64-apple-darwin.tar.gz"
+      sha256 "02d1843accd45c26f29ed38ecf3c4fe0c7fa7766914a60ae3c979039be4ddd67"
     end
     on_intel do
-      url "https://github.com/dualface/agy-accounts/releases/download/v0.3.0/agy-accounts-x86_64-apple-darwin.tar.gz"
-      sha256 "d35690db7498155cf2c40f88a943fafde08da72dec27d9a9de409bbc02954ab8"
+      url "https://github.com/dualface/agy-accounts/releases/download/v0.3.1/agy-accounts-x86_64-apple-darwin.tar.gz"
+      sha256 "b5a0a7aab51a3dbe7a228c32ab542e2db73746b51e7c913444cdb57064e25b1a"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/dualface/agy-accounts/releases/download/v0.3.0/agy-accounts-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "fdd4d11caff9fc4709aade82a9ace27f49aae02952f3e888c9d2f6418bdff36d"
+      url "https://github.com/dualface/agy-accounts/releases/download/v0.3.1/agy-accounts-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "92c632fcae866899750821e0c5dc57002a3f3c2b471df5bdb36d42e7700a98c1"
     end
     on_intel do
-      url "https://github.com/dualface/agy-accounts/releases/download/v0.3.0/agy-accounts-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "b8cb586a066ad81faaf0936168461d046b72d9147529103c3f7654e40a2fcda4"
+      url "https://github.com/dualface/agy-accounts/releases/download/v0.3.1/agy-accounts-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "c35e711ae1e7c9b27ce86ecb561567d9c1eacf76f70460045c694640c9bc74be"
     end
   end
 

@@ -1,37 +1,42 @@
 class KanderBeta < Formula
   desc "Kanban orchestration for multiple AI agents"
   homepage "https://github.com/dualface/kander"
-  version "2.0.0-beta.32"
+  version "2.0.0-beta.33"
   license "MIT"
   conflicts_with "kander", because: "both install a kander executable"
 
   on_macos do
     on_arm do
-      url "https://github.com/dualface/kander/releases/download/v2.0.0-beta.32/kander-darwin-arm64.tar.gz"
-      sha256 "f46fcf0e9239680446eb5a7fb0ddb8b23b1f988dc8c2fb7b01dc176b349076ab"
+      url "https://github.com/dualface/kander/releases/download/v2.0.0-beta.33/kander-darwin-arm64.tar.gz"
+      sha256 "dbdcf0c0139cc70c3eba97e7a4ab24edcaf82dc14f13166a13a5f54399d88aa3"
     end
     on_intel do
-      url "https://github.com/dualface/kander/releases/download/v2.0.0-beta.32/kander-darwin-amd64.tar.gz"
-      sha256 "c54c24385d2cd437b3057fc32cbc74b6c96d4aad03f46a2fe8c1fbc9cca6d96b"
+      url "https://github.com/dualface/kander/releases/download/v2.0.0-beta.33/kander-darwin-amd64.tar.gz"
+      sha256 "753d397561c1217f923e4d89ae556b7fbe7159de8bced47a177be1469d4d453f"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/dualface/kander/releases/download/v2.0.0-beta.32/kander-linux-arm64.tar.gz"
-      sha256 "904d12145a730a3b90ce573fb2b647ffe859ac2f913e8933586a372014702551"
+      url "https://github.com/dualface/kander/releases/download/v2.0.0-beta.33/kander-linux-arm64.tar.gz"
+      sha256 "1ec8112289f534ed0cb2943f7d729a9ec76ad2996459cc211ad62cc5890281f5"
     end
     on_intel do
-      url "https://github.com/dualface/kander/releases/download/v2.0.0-beta.32/kander-linux-amd64.tar.gz"
-      sha256 "2e02189e6cb94f445373952da9d00c1841697e0aa034d5e50babf8c579d24bf8"
+      url "https://github.com/dualface/kander/releases/download/v2.0.0-beta.33/kander-linux-amd64.tar.gz"
+      sha256 "36cf5c4de3244000cbea1f444b8ed855da213d18ba21635e368d14b9983556fa"
     end
   end
 
   def install
-    bin.install "kander"
+    if OS.mac?
+      prefix.install "Kander.app"
+      bin.install_symlink prefix/"Kander.app/Contents/MacOS/kander"
+    else
+      bin.install "kander"
+    end
   end
 
   test do
-    assert_equal "kander 2.0.0-beta.32", shell_output("#{bin}/kander version").strip
+    assert_equal "kander 2.0.0-beta.33", shell_output("#{bin}/kander version").strip
   end
 end

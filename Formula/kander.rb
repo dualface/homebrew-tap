@@ -1,28 +1,28 @@
 class Kander < Formula
   desc "Kanban orchestration for multiple AI agents"
   homepage "https://github.com/dualface/kander"
-  version "2.0.0"
+  version "2.0.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/dualface/kander/releases/download/v2.0.0/kander-darwin-arm64.tar.gz"
-      sha256 "cf085d534eebb13f92320e653a1378c2d83eb244aa51dbac0f6dafb1193cf200"
+      url "https://github.com/dualface/kander/releases/download/v2.0.1/kander-darwin-arm64.tar.gz"
+      sha256 "7ab519e04ed9bbec7aad03241e405525057783e7df6488dbb223e30d65ebf3c6"
     end
     on_intel do
-      url "https://github.com/dualface/kander/releases/download/v2.0.0/kander-darwin-amd64.tar.gz"
-      sha256 "611ee2a824ecc80369aa9da41308f5bbff33973f51ea9b3886b6d764b367efdb"
+      url "https://github.com/dualface/kander/releases/download/v2.0.1/kander-darwin-amd64.tar.gz"
+      sha256 "3885fa5c64d1cce5079073d951012bfc411f44b36c5f67cc8fd396390f1fde59"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/dualface/kander/releases/download/v2.0.0/kander-linux-arm64.tar.gz"
-      sha256 "e907fef1af9e2fe693f0951e0f989622a83a70e831c1785990e992d4cc784103"
+      url "https://github.com/dualface/kander/releases/download/v2.0.1/kander-linux-arm64.tar.gz"
+      sha256 "2f56d7289d3cf2bbc8ddecab3023042c9d7672ce3d487c236ae6309b23837f70"
     end
     on_intel do
-      url "https://github.com/dualface/kander/releases/download/v2.0.0/kander-linux-amd64.tar.gz"
-      sha256 "aa0298b5bc442f696c27946b85d16c55f99b44514c0bc16cb4cb54aa0dc52a5b"
+      url "https://github.com/dualface/kander/releases/download/v2.0.1/kander-linux-amd64.tar.gz"
+      sha256 "6984f2407a9077bd2e2a4160aa675a68963675ae10f159058ea26cbf93b677d1"
     end
   end
 
@@ -36,6 +36,6 @@ class Kander < Formula
   end
 
   test do
-    assert_equal "kander 2.0.0", shell_output("#{bin}/kander version").strip
+    assert_equal "kander 2.0.1", shell_output("#{bin}/kander version").strip
   end
 end

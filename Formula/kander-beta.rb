@@ -1,29 +1,29 @@
 class KanderBeta < Formula
   desc "Kanban orchestration for multiple AI agents"
   homepage "https://github.com/dualface/kander"
-  version "2.0.6"
+  version "2.0.7"
   license "MIT"
   conflicts_with "kander", because: "both install a kander executable"
 
   on_macos do
     on_arm do
-      url "https://github.com/dualface/kander/releases/download/v2.0.6/kander-darwin-arm64.tar.gz"
-      sha256 "23e33099d04081f8405147293995652ac8b58b0124966e44a3eb3cbbaed96278"
+      url "https://github.com/dualface/kander/releases/download/v2.0.7/kander-darwin-arm64.tar.gz"
+      sha256 "f424909a75d49b9dcd59927da1f7d70daab74e4702578576881e168698605020"
     end
     on_intel do
-      url "https://github.com/dualface/kander/releases/download/v2.0.6/kander-darwin-amd64.tar.gz"
-      sha256 "d18d535d39adb2dc51dc2589075006f1f49fd4296d9d314d4a865a00e0c17ed2"
+      url "https://github.com/dualface/kander/releases/download/v2.0.7/kander-darwin-amd64.tar.gz"
+      sha256 "89367b7c04dfda0129b574fe86ac2f187515990f17095f8e2f5c4cf8fafae369"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/dualface/kander/releases/download/v2.0.6/kander-linux-arm64.tar.gz"
-      sha256 "47d61d296d1138203a8b6baefc3ad385bbfd72dcd9fb9405b881f90c5fdcf0d9"
+      url "https://github.com/dualface/kander/releases/download/v2.0.7/kander-linux-arm64.tar.gz"
+      sha256 "41c2283db1726fbc5528b3979e1793f60057917adc73fad1a9ee38cbb13663c7"
     end
     on_intel do
-      url "https://github.com/dualface/kander/releases/download/v2.0.6/kander-linux-amd64.tar.gz"
-      sha256 "65e89ed3dd40fd93dd792960636e02264732d7bfb2ef85fa09f0f2001a83a5d7"
+      url "https://github.com/dualface/kander/releases/download/v2.0.7/kander-linux-amd64.tar.gz"
+      sha256 "aa0daf1c88de1b5d9291882738a7ac85ac4b407082bb679d07b484a597850be9"
     end
   end
 
@@ -37,6 +37,6 @@ class KanderBeta < Formula
   end
 
   test do
-    assert_equal "kander 2.0.6", shell_output("#{bin}/kander version").strip
+    assert_equal "kander 2.0.7", shell_output("#{bin}/kander version").strip
   end
 end
